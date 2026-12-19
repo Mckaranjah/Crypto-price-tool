@@ -19,8 +19,6 @@ Shows the latest Bitcoin, Ethereum, and Solana prices in USD using the CoinGecko
 
 ## Usage
 
-Run the cryptocurrency tool:
-
 ```powershell
 python day1_crypto.py
 ```

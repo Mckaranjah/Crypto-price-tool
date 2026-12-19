@@ -2,11 +2,15 @@
 
 Shows the latest Bitcoin, Ethereum, and Solana prices in USD using the CoinGecko API.
 
-The project also includes `day1_countries.py`, which displays basic country information from the REST Countries API.
-
 ## Setup
 
-1. Clone the repository and open the `Week_1/day1` folder.
+1. Clone the repository and open the project folder:
+
+   ```powershell
+   git clone https://github.com/Mckaranjah/Crypto-price-tool.git
+   cd Crypto-price-tool
+   ```
+
 2. Install the dependencies:
 
    ```powershell
@@ -21,13 +25,7 @@ Run the cryptocurrency tool:
 python day1_crypto.py
 ```
 
-Run the country information tool:
-
-```powershell
-python day1_countries.py
-```
-
-No API key is required for the country tool, although `RESTCOUNTRIES_API_KEY` can optionally be set in a `.env` file for commercial API access.
+No API key is required for CoinGecko.
 
 ## Example Output
 
